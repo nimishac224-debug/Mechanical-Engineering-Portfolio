@@ -1,6 +1,6 @@
 # Mechanical Engineering Portfolio
 
-Six reproducible, AI-assisted computational engineering demonstrations for learning and review.
+Seven reproducible, AI-assisted computational engineering demonstrations for learning and review.
 
 | Project | Result |
 |---|---|
@@ -11,6 +11,8 @@ Six reproducible, AI-assisted computational engineering demonstrations for learn
 | [Automotive component optimization](automotive-component-optimization/) | Beam sizing under stress and deflection constraints |
 | [Heat exchanger analysis](heat-exchanger-analysis/) | Effectiveness–NTU comparison |
 | [Inventory optimization](inventory-optimization/) | Forecasting, EOQ and reorder point |
+
+| [EV Lab](ev-lab/) | Interactive browser-based vehicle physics simulator |
 
 ## Reproduce
 ```bash
