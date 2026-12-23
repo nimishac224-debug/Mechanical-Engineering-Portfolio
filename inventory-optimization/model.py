@@ -8,9 +8,11 @@ ma=np.full(len(d),np.nan);es=ma.copy();level=d[0]
 for i in range(1,len(d)):
  es[i]=level;level=.3*d[i]+.7*level
  if i>=4:ma[i]=np.mean(d[i-4:i])
+validation=52
 split=78
+validation_scores=[np.mean(abs(d[validation:split]-x[validation:split])) for x in [ma,es]]
+best=[ma,es][int(np.argmin(validation_scores))]
 scores=[np.mean(abs(d[split:]-x[split:])) for x in [ma,es]]
-best=[ma,es][int(np.argmin(scores))]
 D=np.mean(d[:split])*52;S,H=500,40
 eoq=np.sqrt(2*D*S/H)
 sigma=np.std((d-best)[4:split],ddof=1)
