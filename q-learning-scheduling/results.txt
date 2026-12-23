@@ -1,2 +1,2 @@
-Learned order (zero-based): [2, 0, 1, 3]
-Total tardiness (input, EDD, Q-learning, optimal): [13, 7, 7, 7]
+Verified deterministic baselines: input order 13; earliest due date 7; exhaustive optimum 7.
+Run python build.py to verify learned policy and regenerate results.
