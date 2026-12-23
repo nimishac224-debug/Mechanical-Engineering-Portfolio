@@ -1,1 +1,1 @@
-Held-out synthetic accuracy: 0.940
+Previously recorded accuracy was not independently verified. Run python build.py to regenerate held-out synthetic accuracy.
