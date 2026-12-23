@@ -1,0 +1,3 @@
+# Lightweight automotive mounting bracket
+Parametric rectangular cantilever surrogate for an automotive mounting bracket. Compare steel and aluminium under a 1000 N end load, length 120 mm, width 40 mm, thickness 5–30 mm. Minimize mass subject to yield safety factor >= 2 and deflection <= 0.5 mm. Uses elementary beam theory, not FEA. Stress concentrations, fatigue, joints and actual vehicle loads are excluded.
+Run `python automotive-component-optimization/model.py` from the root. Outputs candidate CSV and mass/stress/deflection plot. Interview: explain section modulus, stiffness versus strength, and why physical validation is necessary.
