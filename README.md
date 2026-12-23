@@ -1,6 +1,6 @@
 # Mechanical Engineering Portfolio
 
-Seven reproducible, AI-assisted computational engineering demonstrations for learning and review.
+Eight reproducible, AI-assisted computational engineering demonstrations for learning and review.
 
 | Project | Result |
 |---|---|
@@ -13,6 +13,8 @@ Seven reproducible, AI-assisted computational engineering demonstrations for lea
 | [Inventory optimization](inventory-optimization/) | Forecasting, EOQ and reorder point |
 
 | [EV Lab](ev-lab/) | Interactive browser-based vehicle physics simulator |
+
+| [FactoryOS](factory-os/) | Playable manufacturing operations simulation |
 
 ## Reproduce
 ```bash
