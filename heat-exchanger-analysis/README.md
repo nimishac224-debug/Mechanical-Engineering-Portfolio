@@ -1,0 +1,2 @@
+# Counterflow heat exchanger sizing
+Compare parallel and counterflow arrangements using effectiveness–NTU for water streams (hot inlet 80°C, cold inlet 20°C, mass flows 0.2 and 0.3 kg/s, cp 4180 J/kg K). Sweep UA from 100 to 2500 W/K; find the smallest UA meeting a 45°C cold outlet target. Check energy balance and effectiveness bounds. Constant properties, no heat losses or pressure-drop model. Run `python heat-exchanger-analysis/model.py`. Generates CSV and effectiveness curves. Interview: explain NTU, capacity ratio, and counterflow advantage.
